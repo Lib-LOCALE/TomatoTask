@@ -9,7 +9,9 @@
   <a href="https://github.com/Lib-LOCALE/TomatoTask/releases"><img src="https://img.shields.io/github/v/release/Lib-LOCALE/TomatoTask" alt="Latest published release"></a>
 </p>
 
-![TomatoTask timer and daily majolica tiles](.github/images/slint-timer.png)
+<p align="center">
+  <a href=".github/images/demo.mp4"><img src=".github/images/demo.webp" alt="TomatoTask: picking a task, focusing, and a new tile painted at the end of the session" width="100%"></a>
+</p>
 
 ## What you can do
 
@@ -21,9 +23,7 @@
 
 ## Install
 
-The Slint port is **1.2.0 in development**. Build it from source below. The [Releases page](https://github.com/Lib-LOCALE/TomatoTask/releases) lists the published builds, including 1.1.3 for Windows and Linux.
-
-Tagged native builds are configured to produce a Linux x86-64 tar archive and a Windows x86-64 ZIP. Extract the archive and run `tomatotask` on Linux or `tomatotask.exe` on Windows.
+Download the Linux x86-64 `.tar.gz` or the Windows x86-64 `.zip` from the [latest release](https://github.com/Lib-LOCALE/TomatoTask/releases/latest). Extract it, then run `tomatotask` on Linux or `tomatotask.exe` on Windows.
 
 ## Build from source
 
