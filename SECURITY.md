@@ -6,8 +6,8 @@ We release patches for security vulnerabilities. Currently supported versions:
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.1.x   | :white_check_mark: |
-| < 1.0   | :x:                |
+| 26.12.x | :white_check_mark: |
+| < 26.12 | :x:                |
 
 ## Reporting a Vulnerability
 
