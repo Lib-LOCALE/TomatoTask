@@ -2,10 +2,23 @@
 
 All notable changes to TomatoTask will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+Since 26.12.01, versions use the year, month and release number of the month.
 
 ## [Unreleased]
+
+## [26.12.01] - 2026-12-25
+
+### Security
+
+- Update `serde_json` and `url` to versions that fix four known vulnerabilities.
+
+### Changed
+
+- New TomatoTask logo and application icons, including the Windows executable icon.
+- Version numbers now follow the year, month and release number.
+
+## [1.2.0] - 2026-11-07
 
 - Port the desktop interface to Slint and Winit. Existing SQLite data and JSON backups use the same format.
 - Build, test and package the app with Cargo. Tagged builds produce portable Linux and Windows archives.

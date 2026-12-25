@@ -4916,7 +4916,7 @@ dependencies = [
 
 [[package]]
 name = "tomatotask"
-version = "1.2.0"
+version = "26.12.1"
 dependencies = [
  "chrono",
  "dirs",

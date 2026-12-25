@@ -25,8 +25,9 @@ jobs:
       - name: Verify tag matches Cargo version
         shell: bash
         run: |
-          version=$(cargo metadata --no-deps --format-version 1 | python -c 'import json, sys; print(json.load(sys.stdin)["packages"][0]["version"])')
-          test "$GITHUB_REF_NAME" = "v$version"
+          # Cargo forbids leading zeros: 26.12.1 is published as v26.12.01
+          IFS=. read -r year month number <<< "$(cargo pkgid | sed "s/.*[#@]//")"
+          test "$GITHUB_REF_NAME" = "$(printf "v%02d.%02d.%02d" "$year" "$month" "$number")"
       - run: cargo test --locked
       - run: cargo build --release --locked
       - name: Package Linux binary
